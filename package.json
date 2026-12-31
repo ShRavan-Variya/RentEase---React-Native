@@ -5,7 +5,7 @@
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "test": "jest",
     "lint": "eslint .",
     "proxy": "http://192.168.1.6:5000"
@@ -43,5 +43,8 @@
   },
   "jest": {
     "preset": "react-native"
+  },
+  "overrides": {
+    "on-headers@1.0.2": "1.1.0"
   }
 }
